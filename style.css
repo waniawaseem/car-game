@@ -1,0 +1,9 @@
+body{
+    background-image: url(images/roadimage.jpg);
+    background-size: 90%;
+}
+#img{
+    position: absolute;
+    top: 0px;
+}
+ 
